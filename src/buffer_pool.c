@@ -1,0 +1,1 @@
+/* Caches pages and flushes the log before saving a dirty page. */

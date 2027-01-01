@@ -1,0 +1,1 @@
+/* A crash in the middle of Undo is recovered correctly. */

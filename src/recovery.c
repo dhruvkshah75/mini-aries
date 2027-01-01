@@ -1,0 +1,1 @@
+/* Repairs db.data from db.wal after a crash. */

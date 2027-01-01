@@ -1,0 +1,1 @@
+/* Committed changes are redone and uncommitted ones undone after a crash. */

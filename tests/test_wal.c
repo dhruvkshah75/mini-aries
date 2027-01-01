@@ -1,0 +1,1 @@
+/* Log records survive a reopen and stay in LSN order. */

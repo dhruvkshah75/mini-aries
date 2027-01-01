@@ -1,0 +1,1 @@
+/* Appends log records in memory and flushes them to db.wal. */
