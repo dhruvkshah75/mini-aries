@@ -15,7 +15,7 @@ typedef uint32_t tx_id_t;
 typedef struct {
     page_id_t page_id;                 /* which page is this */
     uint32_t  reserved;                /* not used, to fill the 4 byte -> padding */
-    lsn_t     page_lsn;                /* LSN of the latest WAL record for this page (Redo only applies LSN > page_lsn) */
+    lsn_t     page_lsn;                /* LSN of the latest WAL record for this page (Redo only when LSN > page_lsn) */
     int64_t   value;                   /* actual data in the slot of database. */
     uint8_t   unused[PAGE_SIZE - 24];  /* extra padding of 4096 - 24 bytes as this db is just a example */
 } Page;
